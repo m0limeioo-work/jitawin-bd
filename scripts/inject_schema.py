@@ -291,7 +291,7 @@ def schemas_for(rel: str) -> list[dict]:
     if rel == "about-jitawin/index.html":
         return collection(
             "/about-jitawin/",
-            "What is JitaWin Bangladesh? Brand & Platform Guide",
+            "jitawin — JitaWin বাংলাদেশ গাইড",
             "Learn what JitaWin is for Bangladeshi players: operator, license, games, payments and sister brands.",
             [
                 ("/about-jitawin/license-safety.html", "License & Safety"),
@@ -303,7 +303,7 @@ def schemas_for(rel: str) -> list[dict]:
         ) + [
             webpage(
                 "/about-jitawin/",
-                "What is JitaWin Bangladesh?",
+                "jitawin — JitaWin বাংলাদেশ গাইড",
                 "Independent overview of the JitaWin brand for Bangladesh players.",
                 "AboutPage",
             )

@@ -248,7 +248,7 @@ def build_all():
     # ABOUT hub
     page(
         "about-jitawin/index.html",
-        "What is JitaWin Bangladesh? Brand &amp; Platform Guide 2026",
+        "jitawin — JitaWin বাংলাদেশ গাইড",
         "Learn what JitaWin is for Bangladeshi players: operator Altervance Ltd., license ALSI-142311014, games, payments and sister brands.",
         "JitaWin কী? — বাংলাদেশ মার্কেটের জন্য সংক্ষিপ্ত পরিচিতি",
         "JitaWin একটি অনলাইন গেমিং প্ল্যাটফর্ম (স্লট, লাইভ, স্পোর্টস, ফিশিং)। এই সাইটটি অফিসিয়াল নয় — স্বাধীন এজেন্ট কনটেন্ট গাইড।",
